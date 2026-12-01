@@ -1,0 +1,26 @@
+{
+  "description": "Machine learning interview questions and answers from basics to deep learning and LLMs: bias-variance, metrics, AUC, regression, trees, boosting, clustering, PCA, backprop, optimizers, transformers, attention, RAG, LoRA and ML system design, with from-scratch Python code.",
+  "topics": [
+    "machine-learning",
+    "machine-learning-interview-questions",
+    "interview-questions",
+    "deep-learning",
+    "data-science",
+    "ml-engineer",
+    "transformers",
+    "llm",
+    "ml-system-design",
+    "statistics",
+    "python",
+    "interview-preparation",
+    "neural-networks",
+    "machine-learning-interview",
+    "interview-practice",
+    "data-science-interview",
+    "data-science-interview-questions",
+    "ai-interview-questions",
+    "coding-interview-questions",
+    "coding-interviews"
+  ],
+  "pages": true
+}

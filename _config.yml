@@ -1,0 +1,6 @@
+title: "Machine Learning Interview Questions and Answers: From Basics to Deep Learning and LLMs (2027)"
+description: "Machine learning interview questions and answers from basics to deep learning and LLMs: bias-variance, metrics, AUC, regression, trees, boosting, clustering, PCA, backprop, optimizers, transformers, attention, RAG, LoRA and ML system design, with from-scratch Python code."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
